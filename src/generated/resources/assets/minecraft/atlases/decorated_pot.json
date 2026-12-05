@@ -42,7 +42,8 @@
         "lapis": "clayworks:entity/decorated_pot_trim_palettes/lapis",
         "netherite": "clayworks:entity/decorated_pot_trim_palettes/netherite",
         "quartz": "clayworks:entity/decorated_pot_trim_palettes/quartz",
-        "redstone": "clayworks:entity/decorated_pot_trim_palettes/redstone"
+        "redstone": "clayworks:entity/decorated_pot_trim_palettes/redstone",
+        "resin": "clayworks:entity/decorated_pot_trim_palettes/resin"
       },
       "sources": [
         {

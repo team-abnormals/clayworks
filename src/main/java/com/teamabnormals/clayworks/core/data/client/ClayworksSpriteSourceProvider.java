@@ -3,7 +3,10 @@ package com.teamabnormals.clayworks.core.data.client;
 import com.teamabnormals.clayworks.core.Clayworks;
 import com.teamabnormals.clayworks.core.api.ClayworksTrims;
 import net.minecraft.core.HolderLookup.Provider;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.armortrim.TrimMaterials;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.common.data.SpriteSourceProvider;
@@ -30,7 +33,8 @@ public final class ClayworksSpriteSourceProvider extends SpriteSourceProvider {
 						TrimMaterials.COPPER,
 						TrimMaterials.EMERALD,
 						TrimMaterials.LAPIS,
-						TrimMaterials.AMETHYST
+						TrimMaterials.AMETHYST,
+						ResourceKey.create(Registries.TRIM_MATERIAL, ResourceLocation.withDefaultNamespace("resin"))
 				));
 	}
 }
