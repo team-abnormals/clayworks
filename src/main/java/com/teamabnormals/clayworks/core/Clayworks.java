@@ -20,7 +20,6 @@ import com.teamabnormals.clayworks.core.registry.*;
 import com.teamabnormals.clayworks.core.registry.ClayworksRecipes.ClayworksRecipeSerializers;
 import com.teamabnormals.clayworks.core.registry.ClayworksRecipes.ClayworksRecipeTypes;
 import com.teamabnormals.clayworks.core.registry.helper.ClayworksBlockSubRegistryHelper;
-import com.teamabnormals.gallery.core.data.client.GalleryItemModelProvider;
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.DataGenerator;
@@ -101,8 +100,6 @@ public class Clayworks {
 		generator.addProvider(client, new ClayworksBlockStateProvider(output, helper));
 		generator.addProvider(client, new ClayworksLanguageProvider(output));
 		generator.addProvider(client, new ClayworksSpriteSourceProvider(output, provider, helper));
-
-		generator.addProvider(client, new GalleryItemModelProvider(MOD_ID, output, helper, provider));
 	}
 
 	public static ResourceLocation location(String path) {
