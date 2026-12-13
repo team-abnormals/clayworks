@@ -1,3 +1,2 @@
-* Updated Decorated Pot tooltip
-* Fixed dyed Decorated Pots not being in functional blocks tab
-* Fixed Decorated Pots from Trial Chambers not having tooltips
+* Fixed Kilns not having NeoForge capabilities attached
+* Added Resin trim support for Decorated Pots if one is present 
